@@ -1,0 +1,9 @@
+# Единые окончания строк (LF) во всех файлах — чтобы GitHub Desktop не предупреждал про LF/CRLF.
+* text=auto eol=lf
+
+# Картинки — не текст, не трогать
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
